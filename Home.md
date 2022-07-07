@@ -4,5 +4,5 @@ Este proyecto se inició con la intención de hacer funcionar un aplicativo Andr
 
 ## Contenidos
 
-* Manual Técnico
-* Manual Usuario
+* [Manual Técnico](https://github.com/ChristianCB16/imageTOtext/blob/main/Documentation/Manual%20Ténico.md#manual-técnico)
+* [Manual Usuario](https://github.com/ChristianCB16/imageTOtext/blob/main/Documentation/Manual%20del%20Usuario.md)
